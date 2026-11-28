@@ -1,5 +1,5 @@
 
-![My Profile Banner](https://github.com/Githubuser1708/Githubuser1708/blob/main/githubbanner.png)
+![My Profile Banner](https://github.com/Githubuser1708/Githubuser1708/blob/main/githubtree.gif)
 
 # Hi there, I'm GitHubUser1708 
 
